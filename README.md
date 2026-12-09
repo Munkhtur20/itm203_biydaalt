@@ -67,12 +67,16 @@
 ## 5. Төслийн бүтэц
 
 ```text
+
 ITM203_FitnessClub/
 │
 ├── FitnessClub.csproj
 ├── Program.cs
 ├── README.md
 ├── .gitignore
+│
+├── Database/
+│   └── FitnessClubDB.sql
 │
 ├── Models/
 │   ├── Member.cs
@@ -88,7 +92,8 @@ ITM203_FitnessClub/
 │   └── MainForm.cs
 │
 └── Data/
-```
+    └── .gitkeep
+
 
 ### Файлуудын тайлбар
 
